@@ -1,5 +1,7 @@
 # Welcome to the OCR-System wiki!
 
+![User interface image](data/api/OCR-System.png)
+
 <p align='center'>
   <a href="https://github.com/isabelleysseric/OCR-System">OCR-System</a> (GitHub)
   &nbsp; • &nbsp;<a href="https://github.com/isabelleysseric/OCR-System/wiki">OCR-System</a> (Wiki)<br/>

@@ -1,13 +1,8 @@
-
-
-
 <h1 align="center">Systeme de Reconnaissance optique de caractères</h1>
 
 <p align="center">
-  <img src="./data/api/OCR-System.png" alt="OCR System interface image"/>
+  <img src="https://github.com/isabelleysseric/OCR-System/data/api/OCR-System.png" alt="OCR System interface image"/>
 </p>  
-
-![User interface image](data/api/OCR-System.png)
 
 <p align='center'>
   <a href="https://github.com/isabelleysseric/OCR-System">OCR-System</a> (GitHub)
@@ -17,6 +12,12 @@
   &nbsp; • &nbsp;<a href="https://isabelleysseric.ai/">isabelleysseric.ai</a> (Projects)
   &nbsp; • &nbsp;<a href="https://www.linkedin.com/in/isabelleysseric/">isabelleysseric</a> (LinkedIn) <br/>
 </p>
+<br/>
+<br/>
+
+
+## Author
+[Isabelle Eysseric](https://github.com/isabelleysseric)
 <br/>
 <br/>
 

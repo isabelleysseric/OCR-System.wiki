@@ -1,7 +1,7 @@
 <h1 align="center">Systeme de Reconnaissance optique de caractères</h1>
 
 <p align="center">
-  <img src="https://github.com/isabelleysseric/OCR-System/data/api/OCR-System.png" alt="OCR System interface image"/>
+  <img src="https://github.com/isabelleysseric/OCR-System/blob/master/data/api/OCR-System.png" alt="OCR System interface image"/>
 </p>  
 
 <p align='center'>

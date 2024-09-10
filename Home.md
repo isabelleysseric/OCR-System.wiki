@@ -1,4 +1,11 @@
-# Welcome to the OCR-System wiki!
+
+
+
+<h1 align="center">Systeme de Reconnaissance optique de caractères</h1>
+
+<p align="center">
+  <img src="data/api/OCR-System.png" alt="OCR System interface image"/>
+</p>  
 
 ![User interface image](data/api/OCR-System.png)
 

@@ -98,5 +98,5 @@ Contributions are welcome! If you have any ideas for improvement, feel free to s
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE]() file for more information.
+This project is licensed under the MIT License. See the [LICENSE](https://github.com/isabelleysseric/OCR-System/blob/master/LICENSE) file for more information.
 

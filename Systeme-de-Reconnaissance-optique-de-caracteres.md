@@ -100,5 +100,5 @@ Les contributions sont les bienvenues ! Si vous avez des idées d'amélioration,
 
 ## Licence
 
-Ce projet est sous licence MIT. Voir le fichier [LICENSE]() pour plus d'informations.
+Ce projet est sous licence MIT. Voir le fichier [LICENSE](https://github.com/isabelleysseric/OCR-System/blob/master/LICENSE) pour plus d'informations.
 

@@ -6,19 +6,19 @@
 
 <h2 align="center">    
 
-  <!-- Project Repo -->
-  <a href="https://github.com/isabelleysseric/OCR-System">
-    <img src="https://img.shields.io/badge/Repo-OCR_System-green?style=for-the-badge&logo={ProductsApiRestProject}&logoColor=white" >
-  </a>
-
-  <!-- Wiki Project -->
-  <a href="https://github.com/isabelleysseric/OCR-System/wiki">
-    <img src="https://img.shields.io/badge/Wiki-OCR_System-green?style=for-the-badge&logo={ProductsApiRestProject}&logoColor=white" >
-  </a>
-    
   <!-- GitHub -->
   <a href="https://github.com/isabelleysseric/">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" >
+  </a>  
+
+  <!-- Project Repo -->
+  <a href="https://github.com/isabelleysseric/OCR-System/">
+    <img src="https://img.shields.io/badge/Repo-OCR_System-green?style=for-the-badge&logo={OCR_System}&logoColor=white" >
+  </a>
+
+  <!-- Wiki Project -->
+  <a href="https://github.com/isabelleysseric/OCR-System/wiki/">
+    <img src="https://img.shields.io/badge/Wiki-OCR_System-green?style=for-the-badge&logo={OCR_System}&logoColor=white" >
   </a><br>
     
   <!-- AI Page -->
@@ -26,14 +26,18 @@
     <img src="https://img.shields.io/badge/AI-Page-blue?style=for-the-badge&logo={AI-Page}&logoColor=white" >
   </a>
     
-  <!-- Portfolio -->
+  <!-- Portfollio -->
   <a href="https://isabelleysseric.com/Resume.html">
-    <img src="https://img.shields.io/badge/Portfolio-bfbfbf?style=for-the-badge&logo={Portfolio}&logoColor=white" >
+    <img src="https://img.shields.io/badge/Portfollio-bfbfbf?style=for-the-badge&logo={Portfollio}&logoColor=white" >
   </a>
     
   <!-- LinkedIn -->
   <a href="https://www.linkedin.com/in/isabelleysseric/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" >
+  </a>
+  <!-- GMAIL -->
+  <a href="mailto: isabelleysseric@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" >
   </a>
   
   <!-- Docker Hub -->
@@ -44,16 +48,10 @@
   <!-- Gazebo Sim -->
   <a href="https://hub.docker.com/u/isabelleysseric">
     <img src="https://img.shields.io/badge/Gazebo_Sim-orange?style=for-the-badge&logo={gazebosim}&logoColor=#2496ed" >
-  </a>
-  
-  <!-- GMAIL -->
-  <a href="mailto: isabelleysseric@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" >
-  </a>
+  </a><br/>
   
 </h2>
-<br>
-<br>
+<br/>
 
 
 ## Author

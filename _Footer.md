@@ -20,9 +20,9 @@
     <img src="https://img.shields.io/badge/AI-Page-blue?style=for-the-badge&logo={AI-Page}&logoColor=white" >
   </a>
     
-  <!-- Resume -->
+  <!-- Portfolio -->
   <a href="https://isabelleysseric.com/Resume.html">
-    <img src="https://img.shields.io/badge/Resume-bfbfbf?style=for-the-badge&logo={Resume}&logoColor=white" >
+    <img src="https://img.shields.io/badge/Portfolio-bfbfbf?style=for-the-badge&logo={Portfolio}&logoColor=white" >
   </a>
     
   <!-- LinkedIn -->

@@ -1,5 +1,19 @@
 # Welcome to the OCR-System wiki!
 
+![OCR System image](https://github.com/isabelleysseric/OCR-System/blob/master/data/api/OCR-System.png)
+
+<p align='center'>
+  <a href="https://github.com/isabelleysseric/OCR-System">OCR-System</a> (GitHub)
+  &nbsp; • &nbsp;<a href="https://github.com/isabelleysseric/OCR-System/wiki">OCR-System</a> (Wiki)<br/>
+  <a href="https://github.com/isabelleysseric">isabelleysseric</a> (GitHub)
+  &nbsp; • &nbsp;<a href="https://isabelleysseric.com/">isabelleysseric.com</a> (Portfolio)
+  &nbsp; • &nbsp;<a href="https://isabelleysseric.ai/">isabelleysseric.ai</a> (Projects)
+  &nbsp; • &nbsp;<a href="https://www.linkedin.com/in/isabelle-eysseric/">isabelle-eysseric</a> (LinkedIn) <br/>
+</p>
+<br/>
+<br/>
+
+
 ## Description du projet
 
 OCR System est une application Python qui permet d'extraire du texte à partir de documents PDF, d'images chargées ou d'images capturées via une webcam. L'application utilise la bibliothèque Tesseract OCR pour reconnaître et extraire du texte à partir d'images ou de pages PDF.

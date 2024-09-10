@@ -1,4 +1,4 @@
-<h1 align="center">Systeme de Reconnaissance optique de caractères</h1>
+<h1 align="center">Optical Character Recognition System</h1>
 
 <p align="center">
   <img src="https://github.com/isabelleysseric/OCR-System/blob/master/data/api/OCR-System.png" alt="OCR System interface image"/>
@@ -22,83 +22,81 @@
 <br/>
 
 
-## Description du projet
+## Project description
 
-OCR System est une application Python qui permet d'extraire du texte à partir de documents PDF, d'images chargées ou d'images capturées via une webcam. L'application utilise la bibliothèque Tesseract OCR pour reconnaître et extraire du texte à partir d'images ou de pages PDF.
+OCR System is a Python application that allows you to extract text from PDF documents, uploaded images, or images captured via webcam. The application uses the Tesseract OCR library to recognize and extract text from images or PDF pages.
 
-## Fonctionnalités
+## Features
 
-- **Charger un PDF** : Charge un fichier PDF et extrait le texte de chaque page.
-- **Charger une Image** : Charge une image à partir du système de fichiers et extrait le texte.
-- **Capturer une Image** : Capture une image via une webcam et extrait le texte.
-- **Extraire le texte** : Sauvegarde le texte extrait dans un fichier `.txt`, incluant des informations sur la source (PDF, image chargée, image capturée).
+- **Load PDF**: Loads a PDF file and extracts the text from each page.
+- * *Load Image**: Loads an image from the file system and extracts the text.
+- **Capture Image**: Captures an image via a webcam and extracts the text.
+- **Extract Text**: Saves the extracted text to a `.txt` file, including information about the source (PDF, uploaded image, captured image).
 
-## Prérequis
+## Prerequisites
 
-Avant d'utiliser l'application, assurez-vous d'avoir installé les dépendances suivantes :
+Before using the application, make sure you have installed the following dependencies:
 
 - Python 3.7+
-- Tkinter (inclus avec Python standard)
+- Tkinter (included with standard Python)
 - OpenCV (`cv2`)
 - NumPy
-- Pillow (`PIL`)
-- Tesseract-OCR
+- Pillow (`PIL`) - Tesseract-OCR
 - PyMuPDF (`fitz`)
 - PDF2Image
 - PyTesseract
 
-### Installation de Tesseract-OCR
+### Installing Tesseract-OCR
 
-1. Téléchargez et installez Tesseract-OCR depuis [le site officiel](https://github.com/tesseract-ocr/tesseract).
-2. Ajoutez Tesseract à votre PATH ou spécifiez le chemin vers `tesseract.exe` dans le script Python.
+1. Download and install Tesseract-OCR from [the official website](https://github.com/tesseract-ocr/ tesseract).
+2. Add Tesseract to your PATH or specify the path to `tesseract.exe` in the Python script.
 
-### Installation des dépendances Python
+### Installing Python Dependencies
 
-Vous pouvez installer les dépendances Python nécessaires en exécutant :
+You can install the required Python dependencies by running:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Utilisation
+## Usage
 
-Pour démarrer l'application, exécutez le script principal :
+To start the application, run the main script:
 
 ```bash
 python gui.py
 ```
 
-### Interface utilisateur
+### User Interface
 
-* **Charger un PDF** : Ouvrez un fichier PDF, convertissez chaque page en image, puis extrayez le texte.
-* **Charger une Image** : Chargez une image depuis votre système de fichiers pour en extraire le texte.
-* **Capturer une Image** : Utilisez votre webcam pour capturer une image et extraire le texte.
-* **Analyser l'Image** : Appliquez un prétraitement pour améliorer la reconnaissance de texte.
-* **Extraire le Texte** : Extrait le texte de la source sélectionnée (PDF, image chargée ou image capturée) et enregistre le texte extrait dans un fichier `.txt`.
+* **Load PDF**: Open a PDF file, convert each page to an image, then extract the text.
+* **Load Image**: Load an image from your file system to extract text.
+* **Capture Image**: Use your webcam to capture an image and extract text.
+* **Analyze Image**: Apply preprocessing to improve text recognition. * **Extract Text**: Extracts text from the selected source (PDF, uploaded image or captured image) and saves the extracted text to a `.txt` file.
 
-### Sauvegarde des résultats
+### Saving results
 
-Lors de l'extraction de texte, un fichier `.txt` est généré, incluant des informations sur la source du texte :
+When extracting text, a `.txt` file is generated, including information about the source of the text:
 
-* `captured_image_extracted_text.txt` : Texte extrait d'une image capturée via webcam.
-* `loaded_image_extracted_text.txt` : Texte extrait d'une image chargée.
-* `loaded_pdf_extracted_text.txt` : Texte extrait d'un fichier PDF chargé.
+* `captured_image_extracted_text.txt`: Text extracted from an image captured via webcam.
+* `loaded_image_extracted_text.txt` : Text extracted from a loaded image.
+* `loaded_pdf_extracted_text.txt` : Text extracted from a loaded PDF file.
 
-## Problèmes courants
+## Common Issues
 
-### Erreur `TesseractNotFoundError`
+### `TesseractNotFoundError`
 
-* Assurez-vous que Tesseract-OCR est installé et que le chemin vers `tesseract.exe` est correctement configuré dans le script Python.
+* Make sure Tesseract-OCR is installed and the path to `tesseract.exe` is set correctly in the Python script.
 
-### Aucune extraction de texte
+### No text extraction
 
-* Vérifiez que l'image ou le PDF chargé contient bien du texte reconnaissable. Essayez d'améliorer la qualité de l'image ou d'utiliser une résolution plus élevée.
+* Check that the uploaded image or PDF contains recognizable text. Try improving the quality of the image or use a higher resolution.
 
 ## Contribution
 
-Les contributions sont les bienvenues ! Si vous avez des idées d'amélioration, n'hésitez pas à soumettre une pull request ou à ouvrir une issue.
+Contributions are welcome! If you have any ideas for improvement, feel free to submit a pull request or open an issue.
 
-## Licence
+## License
 
-Ce projet est sous licence MIT. Voir le fichier [LICENSE]() pour plus d'informations.
+This project is licensed under the MIT License. See the [LICENSE]() file for more information.
 
